@@ -1,0 +1,8 @@
+{
+  "short_name": "VoiceMG",
+  "name": "VoiceMG App",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4A90E2"
+}
